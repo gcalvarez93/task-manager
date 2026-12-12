@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>API_URL</key>
-	<string>https://castrodev-api-ypjfqugura-ew.a.run.app</string>
+	<string>https://castrodev-api-440067364782.europe-west1.run.app</string>
 	<key>NSAppTransportSecurity</key>
 	<dict>
 		<key>Allow Local Networking</key>
