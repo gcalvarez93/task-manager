@@ -135,7 +135,7 @@ Deliberate technical debt, documented rather than hidden:
 - Xcode 26+
 - iOS 26+ (simulator or device)
 - Firebase project configured
-- API running at `api.castrodev.com` or locally
+- A running API: the deployed one at `https://castrodev-api-ypjfqugura-ew.a.run.app`, or your own instance
 
 ### Installation
 
@@ -150,7 +150,7 @@ open TaskManager.xcodeproj
 Then:
 
 1. Add your `GoogleService-Info.plist` to the main target in Xcode
-2. Set the API URL in the `API_URL` key of `Info.plist` (defaults to `https://api.castrodev.com`; if the key is missing the app falls back to `http://localhost:5166`)
+2. Set the API URL in the `API_URL` key of `Info.plist` (defaults to `https://castrodev-api-ypjfqugura-ew.a.run.app`; if the key is missing the app falls back to `http://localhost:5166`)
 3. Swift Package Manager dependencies resolve automatically on first open
 4. Build and run with `⌘R`
 
@@ -262,7 +262,7 @@ Deuda técnica asumida a propósito, documentada en lugar de ocultada:
 - Xcode 26+
 - iOS 26+ (simulador o dispositivo)
 - Proyecto Firebase configurado
-- API disponible en `api.castrodev.com` o en local
+- Una API en funcionamiento: la desplegada en `https://castrodev-api-ypjfqugura-ew.a.run.app`, o tu propia instancia
 
 ### Pasos
 
@@ -277,7 +277,7 @@ open TaskManager.xcodeproj
 A continuación:
 
 1. Añade tu `GoogleService-Info.plist` al target principal en Xcode
-2. Indica la URL de la API en la clave `API_URL` de `Info.plist` (por defecto `https://api.castrodev.com`; si la clave no existe, la app usa `http://localhost:5166`)
+2. Indica la URL de la API en la clave `API_URL` de `Info.plist` (por defecto `https://castrodev-api-ypjfqugura-ew.a.run.app`; si la clave no existe, la app usa `http://localhost:5166`)
 3. Las dependencias de Swift Package Manager se resuelven automáticamente al abrir el proyecto
 4. Compila y ejecuta con `⌘R`
 
